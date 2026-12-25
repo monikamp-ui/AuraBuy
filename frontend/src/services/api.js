@@ -1,5 +1,5 @@
 const API_BASE =
-  import.meta.env.VITEAPIBASEURL || "/api";
+  import.meta.env.VITE_API_BASE_URL || "/api";
 
 const TOKEN_KEYS = {
   access: "aurabuy_access_token",
