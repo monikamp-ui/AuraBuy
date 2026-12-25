@@ -1,5 +1,4 @@
-const API_BASE =
-  import.meta.env.VITE_API_BASE_URL || "/api";
+const API_BASE = "https://aurabuy-gtzs.onrender.com/api";
 
 const TOKEN_KEYS = {
   access: "aurabuy_access_token",
